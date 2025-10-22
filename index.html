@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+   <link rel="stylesheet" href="assets/css/bootstrap.min.css">
+   <link rel="stylesheet" href="assets/css/all.min.css">
+</head>
+<body>
+  <div class="container">
+     <div class="row">
+        <div class="col-6 mx-auto mt-5 p-5 bg-secondary">
+      <form action="">
+          <div class="mb-3">
+                <label for="" class="form-label text-warning mt-2 fw-bold">Enter Product Price($)</label>
+            <input type="text" class="form-control form-control-sm " id="price" name="price" required>
+          </div>
+
+        <div class="mb-3">
+            <label for="" class="form-label text-warning fw-bold">Enter Vat(%)</label>
+        <input type="text" class="form-control form-control-sm" id="vat" name="vat" required>
+        </div>
+        
+       
+        <div class="container mt-3">
+          <div class="row">
+          <div class="col-6">
+            <button class="btn btn-sm mt-2 mb-2 text-warning bg-success" id="calculate">calculate</button>
+          </div>
+          </div>
+        </div>
+         <p id="result" class="text-warning fw-bold mt-3 text-center"></p>
+         <p id="results" class="text-warning fw-bold mt-3 text-center"></p>
+      </form>
+        </div>
+        </div>
+       
+  <script src="assets/Js/script.js"></script>
+</body>
+</html>
